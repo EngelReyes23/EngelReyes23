@@ -6,13 +6,23 @@ Since 2022, I have provided Microsoft 365 technical support to administrators ac
 
 I combine enterprise troubleshooting with PowerShell and PnP.PowerShell automation and a background in software development to build practical tools for technical investigations and administration.
 
-## Featured project: AuditNorm 365
+## Featured projects
+
+### AuditNorm 365
 
 I built **AuditNorm 365**, a free, independent browser-based explorer for supported Microsoft Purview Audit exports. It helps investigators normalize records, trace SharePoint and OneDrive activity to the original evidence, and produce scoped technical reports in English or Spanish. Evidence processing stays in the browser.
 
 Built with React, TypeScript, Vite and Web Workers. The public repository contains documentation, release notes and synthetic examples; the application source is private.
 
 [Website](https://auditnorm365.engelreyes23.workers.dev/) · [Open the app](https://auditnorm365.engelreyes23.workers.dev/app/) · [Try the synthetic demo](https://auditnorm365.engelreyes23.workers.dev/app/?lang=en&demo=synthetic) · [Technical case study](https://github.com/EngelReyes23/auditnorm365/blob/main/docs/engineering.md) · [Public repository](https://github.com/EngelReyes23/auditnorm365)
+
+### Microsoft 365 PowerShell Toolkit
+
+An open-source collection of six interactive PowerShell and Zsh tools for **SharePoint Online**, **OneDrive for Business**, and synchronization troubleshooting. It covers legacy user identity repair, unique permission scopes, recycle bins and Preservation Hold Library analysis, version history cleanup, and local path diagnostics on Windows and macOS.
+
+Built with PowerShell, PnP.PowerShell and Zsh, with simulation or preview workflows where applicable and local reporting. Published under the MIT License.
+
+[Public repository](https://github.com/EngelReyes23/m365-powershell-toolkit) · [Documentation](https://github.com/EngelReyes23/m365-powershell-toolkit#readme) · [MIT License](https://github.com/EngelReyes23/m365-powershell-toolkit/blob/main/LICENSE)
 
 ## Selected projects
 
